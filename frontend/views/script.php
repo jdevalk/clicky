@@ -5,6 +5,10 @@
  * @package Clicky/View
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit();
+}
+
 ?>
 <script>
 	<?php
