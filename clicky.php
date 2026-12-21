@@ -15,6 +15,7 @@
  * Requires PHP:      7.4
  * Requires at least: 5.9
  * Author URI:        https://joost.blog/
+ * Domain Path:       /languages
  * Text Domain:       clicky
  */
 
@@ -58,7 +59,11 @@ class Clicky_Plugin {
 	 * @return void
 	 */
 	public function init() {
-		load_plugin_textdomain( 'clicky', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+		// WordPress 6.8+ loads the bundled translations from the Domain Path header itself.
+		if ( version_compare( get_bloginfo( 'version' ), '6.8', '<' ) ) {
+			// phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- Needed below WordPress 6.8 for the bundled translations.
+			load_plugin_textdomain( 'clicky', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+		}
 
 		if ( is_admin() ) {
 			new Clicky_Admin();
