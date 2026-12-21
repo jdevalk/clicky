@@ -5,6 +5,10 @@
  * @package Clicky/View
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit();
+}
+
 ?><p><?php esc_html_e( 'Why not do any or all of the following:', 'clicky' ); ?></p>
 <ul>
 	<li><a href="https://wordpress.org/plugins/clicky/"><?php esc_html_e( 'Link to it so other folks can find out about it.', 'clicky' ); ?></a></li>

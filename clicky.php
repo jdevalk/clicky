@@ -16,7 +16,13 @@
  * Requires at least: 5.9
  * Author URI:        https://joost.blog/
  * Text Domain:       clicky
+ * License:           GPLv3
+ * License URI:       http://www.gnu.org/licenses/gpl.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit();
+}
 
 if ( ! function_exists( 'add_filter' ) ) {
 	header( 'Status: 403 Forbidden' );

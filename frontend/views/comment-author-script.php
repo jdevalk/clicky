@@ -5,6 +5,10 @@
  * @package Clicky/View
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit();
+}
+
 ?>
 <script type='text/javascript'>
 	function clicky_gc(name) {
